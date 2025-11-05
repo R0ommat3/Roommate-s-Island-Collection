@@ -1,0 +1,67 @@
+@media screen {
+  .print {
+    border: 1px solid black;
+  }
+  .print.collected {
+    background-color: rgba(30,160,10, 0.5);
+  }
+}
+.prints {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  width: 1024px;
+  margin: 0px auto;
+}
+.print {
+  text-align:center;
+  margin: 8px auto;
+}
+
+.print img {
+  width: 70%;
+  border-radius: 8px;
+}
+
+.controls {
+  border: 1px dotted black;
+  width: 600px;
+  margin: 10px auto;
+  padding: 12px;
+  text-align:center;
+}
+
+.clipboardbtns {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  border: 1px solid black;
+  color: white;
+  padding: 12px;
+  border-radius: 0;
+  background-color: rgba(10, 20, 200, 0.7);
+  margin: 10px 8px;
+}
+
+button.activated {
+  background-color: rgba(100, 20, 180, 0.7);
+}
+
+@media print {
+
+  .print {
+    padding: 0 8px;
+    break-inside:avoid;
+  }
+  .prints {
+    grid-template-columns: 33% 33% 33%;
+    width: 100%;
+  }
+  .print.collected {
+    display: none;
+  }
+  .controls {
+    display: none;
+  }
+}
